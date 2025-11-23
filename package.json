@@ -1,0 +1,14 @@
+{
+  "name": "telegram-hello-bot",
+  "version": "1.0.0",
+  "description": "Simple Telegram bot that says hello",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
